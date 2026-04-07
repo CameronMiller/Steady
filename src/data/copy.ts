@@ -110,9 +110,14 @@ export const todayCopy = {
 export const guidedCopy = {
   exit: 'Exit',
   timerEyebrow: 'Timer',
-  timerReady: 'Take your time',
+  /** Shown before the user starts the countdown */
+  timerIdleHint:
+    'Read the instructions above. Start the timer when you are ready—nothing begins until you tap.',
+  timerPlanned: 'Planned duration',
+  startTimer: 'Start timer',
+  timerReady: 'Timer done—move on whenever you are ready',
   skipTimer: 'Skip timer',
-  next: 'Next',
+  back: 'Back',
   finish: 'Finish',
   nextExercise: 'Next exercise',
   emptyTitle: 'Nothing to show yet',
